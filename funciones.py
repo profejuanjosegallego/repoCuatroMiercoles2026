@@ -1,0 +1,33 @@
+import random
+def registrar_empleados(numero_empleados):
+    empleados=[]
+    for _  in range(numero_empleados):
+        empleado={
+            "nombre":input("Digita tu nombre :"),
+            "correo":input("Digita tu correo: "),
+            "contraseña":input("Digita tu contraseña: "),
+            "cargo":input("Digita tu cargo: "),
+        }
+        empleados.append(empleado)
+    return empleados
+
+def generar_medidas(numero_medidas):
+    medidas=[]
+    for _ in range (numero_medidas):
+        medida=random.randint(0,450)
+        medidas.append(medida)
+    return medidas
+
+def calcular_promedio(medidas):
+    promedio=sum(medidas)/len(medidas)
+    return promedio
+
+def evaluar_promedio(promedio):
+    if promedio>0 and promedio<=250:
+        return "Apagar turbinas y operar al 50%"
+    elif promedio>250 and promedio<=450:
+        return "Operando con normalidad"
+    elif promedio>450:
+        return "Alarma encendida, se recomienda abrir puertas"
+    else:
+        return"Dato invalido"
