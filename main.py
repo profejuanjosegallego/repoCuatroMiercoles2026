@@ -1,0 +1,1 @@
+from function import registrar_empleados, generar_medidas, calcular_promedio, evaluar_promedio
