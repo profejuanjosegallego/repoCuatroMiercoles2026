@@ -5,4 +5,5 @@ medidas = generar_medidas(200)
 promedio = calcular_promedio(medidas)
 evaluacion = evaluar_promedios(promedio)
 
+print("resultados")
 print(evaluacion)
