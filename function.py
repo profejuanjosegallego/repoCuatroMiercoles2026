@@ -30,9 +30,9 @@ def calcular_promedio(medidas):
     return promedio
 
 def evaluar_promedio(promedio):
-    if promedio > 0 and <= 250:
+    if 0 < promedio <= 250:
         return "apagar turbinas y operar al 50%"
-    elif promedio > 250 and <= 450:
+    elif 250 < promedio <= 450:
         return "operando con normalidad"
     elif promedio > 450:
         return "alarma encendida, se recomienda abrir puertas"
